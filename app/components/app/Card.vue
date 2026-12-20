@@ -1,7 +1,7 @@
 <template>
 <div class="card" :class="{ 'is-active': active }" :style="borderWidthStyle">
   <Icon :name="icon ?? 'material-symbols:cookie'" />
-  <NuxtLink :to="url" />
+  <NuxtLink :to="url" :target />
   <span v-if="label !== ''" class="label">{{ label }}</span>
 </div>
 </template>
@@ -15,6 +15,8 @@ const props = defineProps<{
   borderWidth?: string
   active?: boolean
 }>()
+
+const target = computed(() => /^https?:\/\//.test(props.url) ? '_blank' : undefined)
 
 const borderWidthStyle = computed(() => ({
   '--border-width': `var(${props.borderWidth ?? '--border-m'})`
