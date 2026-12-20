@@ -1,7 +1,7 @@
 <template>
 <div class="card" :class="{ 'is-active': active }" :style="borderWidthStyle">
   <Icon :name="icon ?? 'material-symbols:cookie'" />
-  <NuxtLink :to="url" :target :aria-label="label" />
+  <NuxtLink :to="url" :target :aria-label="label" :aria-current-value="url.includes('#') ? 'false' : undefined" />
   <span v-if="!iconOnly" class="label">{{ label }}</span>
 </div>
 </template>
