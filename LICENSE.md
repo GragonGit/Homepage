@@ -37,7 +37,7 @@ SOFTWARE.
 
 The content of the homepage is not covered by the MIT License. You may view it here, but you may not copy, publish, modify or otherwise reuse it without my prior written permission. Content means:
 
-- **Texts**, such as the about section, the experience and education timeline, project descriptions and blog posts, e.g. everything in `content/` and the texts in `app/utils/about.ts`, `app/utils/skills.ts` and `app/utils/projects.ts`
+- **Texts**, such as the about section, the experience and education timeline, project descriptions and blog posts, e.g. everything in `content/` and the texts in `app/utils/about.ts`, `app/utils/skills.ts` and `app/utils/site.ts`
 - **Personal information**, such as my name, contact details, CV, skills and certifications
 - **Images and graphics**, such as screenshots, cover images, the favicon and the QR code in `public/`
 
