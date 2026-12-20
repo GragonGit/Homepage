@@ -1,7 +1,8 @@
 <template>
 <div class="card" :class="{ 'is-active': active }" :style="borderWidthStyle">
   <Icon :name="icon ?? 'material-symbols:cookie'" />
-  <NuxtLink :to="url" :target :aria-label="label" :aria-current-value="url.includes('#') ? 'false' : undefined" />
+  <NuxtLink v-if="url" :to="url" :target :aria-label="label" :aria-current-value="url.includes('#') ? 'false' : undefined" />
+  <button v-else type="button" :aria-label="label" />
   <span v-if="!iconOnly" class="label">{{ label }}</span>
 </div>
 </template>
@@ -9,7 +10,7 @@
 <script lang="ts" setup>
 const props = defineProps<{
   label: string
-  url: string
+  url?: string
   icon?: string
   iconOnly?: boolean
 
@@ -17,7 +18,7 @@ const props = defineProps<{
   active?: boolean
 }>()
 
-const target = computed(() => /^https?:\/\//.test(props.url) ? '_blank' : undefined)
+const target = computed(() => /^https?:\/\//.test(props.url ?? '') ? '_blank' : undefined)
 
 const borderWidthStyle = computed(() => ({
   '--border-width': `var(${props.borderWidth ?? '--border-m'})`
@@ -46,16 +47,22 @@ const borderWidthStyle = computed(() => ({
 
   cursor: pointer
 
-  &:hover, &:focus-visible, &:has(a:focus-visible), &.is-active
+  &:hover, &:focus-visible, &:has(:focus-visible), &.is-active
     transform: translate(-4px, -4px)
     box-shadow: 4px 4px 0px 0px var(--secondary)
 
-a
+a, button
   position: absolute
   inset: 0
   font-size: 0
 
   z-index: 2
+
+button
+  padding: 0
+  border: none
+  background: none
+  cursor: pointer
 
 .iconify
   width: auto

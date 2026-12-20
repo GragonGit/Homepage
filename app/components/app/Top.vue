@@ -1,8 +1,9 @@
 <template>
 <Transition name="fade">
-  <button v-if="isVisible" class="app-top" aria-label="Back to top" @click="scrollToTop">
-    <AppCard label="" icon="material-symbols:arrow-upward-alt" border-width="--border-s" url=""/>
-  </button>
+  <div v-if="isVisible" class="app-top">
+    <AppCard label="Back to top" icon="material-symbols:arrow-upward-alt" icon-only border-width="--border-s"
+      @click="scrollToTop" />
+  </div>
 </Transition>
 </template>
 
@@ -38,11 +39,6 @@ onUnmounted(() => {
   width: 3rem
 
   z-index: 50
-
-  border: none
-  background: none
-  padding: 0
-  cursor: pointer
 
 .fade-enter-active,
 .fade-leave-active

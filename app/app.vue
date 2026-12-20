@@ -2,7 +2,7 @@
 <AppNavbar />
 <NuxtPage class="page" />
 <AppFooter />
-<!-- <AppTop /> -->
+<AppTop />
 </template>
 
 <script lang="ts" setup>
