@@ -1,0 +1,23 @@
+@use '../fonts/index'
+@use './colors'
+@use './borders'
+@use './text'
+
+*, *::before, *::after
+  box-sizing: border-box
+
+body
+  margin: 0
+
+section
+  background-color: var(--primary)
+  color: var(--secondary)
+  border-bottom: var(--border-l) solid var(--accent)
+
+.content
+  width: 100%
+  max-width: 100rem
+  margin-inline: auto
+
+  padding-inline: min(2rem, 5lvw)
+  box-sizing: border-box

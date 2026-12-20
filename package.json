@@ -7,18 +7,31 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "lint": "eslint . --max-warnings=0",
+    "lint:fix": "eslint . --fix"
   },
   "dependencies": {
-    "@nuxt/eslint": "^1.9.0",
-    "@nuxt/icon": "^2.0.0",
-    "@nuxt/image": "^1.11.0",
-    "eslint": "^9.33.0",
-    "nuxt": "^4.0.3",
-    "vue": "^3.5.18",
-    "vue-router": "^4.5.1"
+    "@nuxt/content": "^3.15.2",
+    "@nuxt/eslint": "^1.16.0",
+    "@nuxt/icon": "^2.4.1",
+    "@nuxt/image": "^2.1.0",
+    "better-sqlite3": "^12.5.0",
+    "eslint": "^10.8.0",
+    "nuxt": "^4.4.8",
+    "vue": "^3.5.40",
+    "vue-router": "^5.2.0"
   },
   "devDependencies": {
-    "sass": "^1.90.0"
+    "@iconify-json/devicon": "^1.2.94",
+    "@iconify-json/devicon-plain": "^1.2.85",
+    "@iconify-json/flag": "^1.2.18",
+    "@iconify-json/material-icon-theme": "^1.2.78",
+    "@iconify-json/material-symbols": "^1.2.103",
+    "@iconify-json/mdi": "^1.2.3",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/skill-icons": "^1.2.4",
+    "@iconify-json/vscode-icons": "^1.2.109",
+    "sass": "^1.102.0"
   }
 }
