@@ -12,6 +12,8 @@ gallery:
 
 year: '2026'
 role: Solo Developer
+team: Solo
+developmentTime: ~100 h
 
 stack:
   - label: Unity

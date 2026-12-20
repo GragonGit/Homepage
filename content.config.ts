@@ -22,6 +22,8 @@ export default defineContentConfig({
 
         year: z.string().optional(),
         role: z.string().optional(),
+        team: z.string().optional(),
+        developmentTime: z.string().optional(),
 
         // Tech badges on the detail page, rendered with the existing
         // Card component. `url` is optional and can point at the

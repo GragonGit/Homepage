@@ -13,14 +13,10 @@
     <h1 class="project-title">{{ project.title }}</h1>
     <p v-if="project.description" class="lead">{{ project.description }}</p>
 
-    <dl v-if="project.role || project.year" class="meta">
-      <div v-if="project.role">
-        <dt>Role</dt>
-        <dd>{{ project.role }}</dd>
-      </div>
-      <div v-if="project.year">
-        <dt>Year</dt>
-        <dd>{{ project.year }}</dd>
+    <dl v-if="meta.length" class="meta">
+      <div v-for="item in meta" :key="item.label">
+        <dt>{{ item.label }}</dt>
+        <dd>{{ item.value }}</dd>
       </div>
     </dl>
 
@@ -40,9 +36,16 @@
 <script lang="ts" setup>
 import type { ProjectsCollectionItem } from '@nuxt/content';
 
-defineProps<{
+const props = defineProps<{
   project: ProjectsCollectionItem
 }>()
+
+const meta = computed(() => [
+  { label: 'Role', value: props.project.role },
+  { label: 'Team', value: props.project.team },
+  { label: 'Development Time', value: props.project.developmentTime },
+  { label: 'Year', value: props.project.year },
+].filter(item => item.value))
 </script>
 
 <style lang="sass" scoped>

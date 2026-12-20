@@ -16,6 +16,8 @@ gallery:
 
 year: 2026
 role: Developer, Artist
+team: 2 people
+developmentTime: ~80 h
 
 stack:
   - label: Godot
