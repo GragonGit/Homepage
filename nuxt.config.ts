@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import { readdirSync } from 'node:fs'
+import { siteDescription, siteTitle } from './app/utils/site'
 
 const baseURL = process.env.NUXT_APP_BASE_URL ?? '/'
 
@@ -15,10 +16,17 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: "Homepage",
+      title: siteTitle,
       htmlAttrs: {
         lang: 'en',
       },
+      meta: [
+        { name: 'description', content: siteDescription },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:title', content: siteTitle },
+        { property: 'og:description', content: siteDescription },
+        { name: 'twitter:card', content: 'summary' },
+      ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: `${baseURL}favicon.ico` },
       ]

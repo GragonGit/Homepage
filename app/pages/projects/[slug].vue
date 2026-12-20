@@ -27,10 +27,12 @@ if (!project.value) {
   })
 }
 
+const title = `${project.value?.title} – Tristan`
+
 useSeoMeta({
-  title: project.value?.title,
+  title,
   description: project.value?.description,
-  ogTitle: project.value?.title,
+  ogTitle: title,
   ogDescription: project.value?.description,
   ogImage: project.value?.cover
 })
