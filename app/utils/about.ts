@@ -81,7 +81,7 @@ export const sections: AboutSection[] = [
         items: [
           {
             role: 'M. Sc. Software Engineering',
-            date: 'since September 2025',
+            date: 'September 2025 – Present',
             bullets: [
               { text: 'Ongoing' }
             ],

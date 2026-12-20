@@ -6,7 +6,7 @@
       <div class="information">
         <p><b>I'd love to hear from you!</b></p>
         <p>Just reach out to <a :href="'mailto:' + config.public.contactEmail">{{ config.public.contactEmail }}</a>.</p>
-        <p>Or hit me up on my socials:</p>
+        <p>Or connect with me on:</p>
         <div class="socials">
           <AppCard v-for="link in contactNavigation" :key="link.label" v-bind="link" />
         </div>

@@ -8,7 +8,7 @@ coverAlt: The Skybreakers title screen
 
 gallery:
   - src: /images/projects/skybreakers/poster.jpg
-    alt: Skybreakers advertisment poster
+    alt: Skybreakers advertisement poster
 
 year: '2026'
 role: Solo Developer
@@ -41,9 +41,9 @@ order: 1
 
 ## Overview
 
-Skybreakers is a local multiplayer dogfighting game inspired by the Wii Sports Resort's Air Sports mode. The game was built as a university project with focus on realistic plane controls and custom shaders.
+Skybreakers is a local multiplayer dogfighting game inspired by Wii Sports Resort's Air Sports mode. It was built as a university project with a focus on realistic plane controls and custom shaders.
 
 ## Highlights
 
-- Custom flight model that feels responsive on a keyboard and mouse and controller
-- Custom HLSL shaders for cartoon like graphics
+- Custom flight model that feels responsive on both keyboard & mouse and controller
+- Custom HLSL shaders for cartoon-like graphics

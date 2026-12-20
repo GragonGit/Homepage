@@ -1,18 +1,18 @@
 ---
 title: Too Many Timers
-description: Too Many Timers is a high-score hunting game about staying on top of an ever-growing pile of small, urgent problems until you inevitably lose control.
+description: A high-score hunting game about staying on top of an ever-growing pile of small, urgent problems until you inevitably lose control.
 
-category: Game Jam Game
+category: Game Jam
 cover: /images/projects/too-many-timers/cover.png
-coverAlt: Too Many Timers Cover
+coverAlt: Too Many Timers cover art
 
 gallery:
   - src: /images/projects/too-many-timers/gameplay.png
-    alt: Too Many Timers Gameplay Screenshot
+    alt: Too Many Timers gameplay screenshot
   - src: /images/projects/too-many-timers/warning-sign.png
-    alt: Too Many Timers Gameplay warning sign
+    alt: A warning sign from Too Many Timers
   - src: /images/projects/too-many-timers/steven.png
-    alt: Too Many Timers Gameplay rubber duck
+    alt: Steve, the rubber duck from Too Many Timers
 
 year: 2026
 role: Developer, Artist
@@ -39,11 +39,11 @@ order: 0
 
 ## Overview
 
-Too Many Timers is a high-score hunting game made for the [GMTK Game Jam 2026](https://itch.io/jam/gmtk-jam-2026) with theme being "Count Down". As a team of two we created a multi-tasking exercise where the player has to stop various different timers such as a simon says timer from reaching 0. Everything including almost all assests was created within the span of 48 hours.
+Too Many Timers is a high-score hunting game made for the [GMTK Game Jam 2026](https://itch.io/jam/gmtk-jam-2026) under the theme "Count Down". As a team of two, we created a multitasking challenge in which the player has to keep various timers, such as a Simon Says timer, from reaching zero. Everything, including almost all assets, was created within 48 hours.
 
 ## Highlights
 
-- Unique Timers with different ways of reseting their time
+- Unique timers, each with its own way of resetting
 - Multiplier upgrades for more points
 - Increasing difficulty over time
 - A rubber duck named Steve

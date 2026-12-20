@@ -44,8 +44,8 @@ export const html: Skill = { label: "HTML", url: "https://developer.mozilla.org/
 export const java: Skill = { label: "Java", url: "https://www.java.com", icon: "devicon:java", experienceYears: 5 }
 export const postgresql: Skill = { label: "PostgreSQL", url: "https://www.postgresql.org", icon: "devicon:postgresql", experienceYears: 2 }
 export const python: Skill = { label: "Python", url: "https://www.python.org", icon: "devicon:python", experienceYears: 1 }
-export const sass: Skill = { label: "SASS", url: "https://sass-lang.com", icon: "devicon:sass", experienceYears: 2 }
-export const tailwind: Skill = { label: "TailwindCSS", url: "https://tailwindcss.com", icon: "devicon:tailwindcss", experienceYears: 3 }
+export const sass: Skill = { label: "Sass", url: "https://sass-lang.com", icon: "devicon:sass", experienceYears: 2 }
+export const tailwind: Skill = { label: "Tailwind CSS", url: "https://tailwindcss.com", icon: "devicon:tailwindcss", experienceYears: 3 }
 export const typescript: Skill = { label: "TypeScript", url: "https://www.typescriptlang.org", icon: "devicon:typescript", experienceYears: 4 }
 export const javascript: Skill = { label: "JavaScript", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript", icon: "devicon:javascript", experienceYears: 4 }
 
