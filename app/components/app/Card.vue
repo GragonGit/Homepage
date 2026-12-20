@@ -1,14 +1,14 @@
 <template>
 <div class="card" :class="{ 'is-active': active }" :style="borderWidthStyle">
-  <Icon :name="icon ?? 'material-symbols:cookie'" />
+  <Icon :name="icon" />
   <NuxtLink v-if="url" :to="url" :target :aria-label="label" :aria-current-value="url.includes('#') ? 'false' : undefined" />
-  <button v-else type="button" :aria-label="label" />
+  <button v-else type="button" :aria-label="label" :aria-expanded="expanded" />
   <span v-if="!iconOnly" class="label">{{ label }}</span>
 </div>
 </template>
 
 <script lang="ts" setup>
-const props = defineProps<{
+const props = withDefaults(defineProps<{
   label: string
   url?: string
   icon?: string
@@ -16,12 +16,18 @@ const props = defineProps<{
 
   borderWidth?: string
   active?: boolean
-}>()
+  expanded?: boolean
+}>(), {
+  url: undefined,
+  icon: 'material-symbols:cookie',
+  borderWidth: '--border-m',
+  expanded: undefined
+})
 
 const target = computed(() => /^https?:\/\//.test(props.url ?? '') ? '_blank' : undefined)
 
 const borderWidthStyle = computed(() => ({
-  '--border-width': `var(${props.borderWidth ?? '--border-m'})`
+  '--border-width': `var(${props.borderWidth})`
 }))
 </script>
 
