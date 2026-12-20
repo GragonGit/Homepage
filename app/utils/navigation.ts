@@ -22,7 +22,6 @@ export const footerMainNavigation: NavLink[] = [
 ]
 
 export const legalNavigation: NavLink[] = [
-  { label: "Imprint", url: "https://gragongit.github.io/Info/" },
-  // { label: "Privacy", url: "/privacy" },
-  // { label: "Cookies", url: "/cookies" }
+  { label: "Imprint", url: "https://gragongit.github.io/Info/#impressum" },
+  { label: "Privacy", url: "https://gragongit.github.io/Info/#datenschutz" },
 ]

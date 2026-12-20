@@ -40,7 +40,7 @@
 <script lang="ts" setup>
 import type { ProjectsCollectionItem } from '@nuxt/content';
 
-const props = defineProps<{
+defineProps<{
   project: ProjectsCollectionItem
 }>()
 </script>

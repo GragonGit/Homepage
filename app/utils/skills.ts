@@ -61,8 +61,8 @@ export const postman: Skill = { label: "Postman", url: "https://www.postman.com"
 export const vscode: Skill = { label: "VSCode", url: "https://code.visualstudio.com", icon: "devicon:vscode", experienceYears: 6 }
 
 // ── Languages ──────────────────────────────────────
-export const german: SkillCard = { label: "German", url: "https://en.wikipedia.org/wiki/German_language", icon: "openmoji:flag-germany", subLabel: 'Native' }
-export const english: SkillCard = { label: "English", url: "https://en.wikipedia.org/wiki/English_language", icon: "openmoji:flag-united-kingdom", subLabel: 'C1', badge: 'Certified' }
+export const german: SkillCard = { label: "German", url: "https://en.wikipedia.org/wiki/German_language", icon: "flag:de-1x1", subLabel: 'Native' }
+export const english: SkillCard = { label: "English", url: "https://en.wikipedia.org/wiki/English_language", icon: "flag:gb-1x1", subLabel: 'C1', badge: 'Certified' }
 
 
 // ── Navigation ──────────────────────────────────────

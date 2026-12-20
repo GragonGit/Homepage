@@ -50,6 +50,17 @@ export default defineNuxtConfig({
     provider: 'none'
   },
 
+  icon: {
+    provider: 'none',
+    fallbackToApi: false,
+    iconifyApiEndpoint: '',
+    clientBundle: {
+      scan: {
+        globInclude: ['app/**/*.{vue,ts}', 'content/**/*.md']
+      }
+    }
+  },
+
   content: {
     build: {
       markdown: {

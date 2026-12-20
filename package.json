@@ -23,6 +23,15 @@
     "vue-router": "^5.2.0"
   },
   "devDependencies": {
+    "@iconify-json/devicon": "^1.2.94",
+    "@iconify-json/devicon-plain": "^1.2.85",
+    "@iconify-json/flag": "^1.2.18",
+    "@iconify-json/material-icon-theme": "^1.2.78",
+    "@iconify-json/material-symbols": "^1.2.103",
+    "@iconify-json/mdi": "^1.2.3",
+    "@iconify-json/simple-icons": "^1.2.107",
+    "@iconify-json/skill-icons": "^1.2.4",
+    "@iconify-json/vscode-icons": "^1.2.109",
     "sass": "^1.102.0"
   }
 }
