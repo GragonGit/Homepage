@@ -1,5 +1,11 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { readdirSync } from 'node:fs'
+
 const baseURL = process.env.NUXT_APP_BASE_URL ?? '/'
+
+const projectRoutes = readdirSync(new URL('./content/projects', import.meta.url))
+  .filter(file => file.endsWith('.md'))
+  .map(file => `/projects/${file.slice(0, -'.md'.length).toLowerCase()}`)
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-08-25',
@@ -31,6 +37,13 @@ export default defineNuxtConfig({
         '@vue/devtools-core',
         '@vue/devtools-kit',
       ]
+    }
+  },
+
+  nitro: {
+    prerender: {
+      routes: projectRoutes,
+      autoSubfolderIndex: false
     }
   },
 
