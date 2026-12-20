@@ -1,7 +1,7 @@
 <template>
 <footer>
   <div class="content">
-    <div class="links">
+    <div class="links links--nav">
       <nav>
         <NuxtLink v-for="link in footerMainNavigation" :key="link.url" :to="link.url"
           :aria-current-value="link.url.includes('#') ? 'false' : undefined">{{ link.label }}</NuxtLink>
@@ -11,7 +11,7 @@
       </nav>
     </div>
     <hr noshade>
-    <div class="links">
+    <div class="links links--legal">
       <span>© {{ new Date().getFullYear() }} Tristan. All rights reserved.</span>
       <nav>
         <NuxtLink v-for="link in legalNavigation" :key="link.url" :to="link.url" target="_blank">{{ link.label }}</NuxtLink>
@@ -45,7 +45,7 @@ footer
   background-color: var(--primary)
 
   & a
-    font-size: clamp(0.7rem, 3vw, 1rem)
+    font-size: 1rem
 
 .content
   max-width: 60rem
@@ -56,9 +56,6 @@ footer
   justify-content: space-between
   gap: 1.5rem 2rem
 
-  & > span
-    font-size: clamp(0.5rem, 2vw, 1rem)
-  
 nav
   display: flex
   flex-direction: row
@@ -70,4 +67,27 @@ nav
 
 hr
   border: var(--border-xs) solid var(--secondary)
+
+@media (max-width: 1100px)
+  footer
+    padding-bottom: 5.5rem
+
+@media (max-width: 640px)
+  footer
+    padding-inline: 0
+
+  .links--nav
+    display: grid
+    grid-template-columns: 1fr 1fr
+
+    nav
+      flex-direction: column
+      gap: 0.75rem
+
+  .links--legal
+    flex-direction: column
+    gap: 1rem
+
+    span
+      order: 1
 </style>
