@@ -24,6 +24,7 @@ export interface AboutSection {
   type?: 'timeline' | 'text'
   entries?: TimelineEntry[]
   content?: string[]
+  footnote?: string
 }
 
 /**
@@ -90,9 +91,9 @@ export const sections: AboutSection[] = [
             role: 'B. Sc. Software Engineering',
             date: 'September 2021 – August 2025',
             bullets: [
-              { text: 'GPA: 4.0' },
+              { text: 'Final Grade: 1.0*' },
               {
-                text: 'Bachelor Thesis Grade: 4.0',
+                text: 'Bachelor Thesis Grade: 1.0*',
                 // link: '#',
                 // linkLabel: 'Read More',
                 // comingSoon: true,
@@ -107,11 +108,12 @@ export const sections: AboutSection[] = [
           {
             role: 'Social System Design',
             date: 'October 2024 – March 2025',
-            bullets: [{ text: 'GPA: 4.0' }, { text: 'Student Exchange' }],
+            bullets: [{ text: 'GPA: 4.0 / 4.0' }, { text: 'Student Exchange' }],
           },
         ],
       },
     ],
+    footnote: '* German grading scale: 1.0 (best, equivalent to GPA 4.0) to 4.0 (lowest pass)',
   },
 
   // Example of how to add a free-form "About me" tab later — just

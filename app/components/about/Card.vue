@@ -17,6 +17,7 @@
       :inert="activeKey !== section.key">
       <AboutTimeline v-if="section.type === 'timeline'" :entries="section.entries ?? []" />
       <AboutText v-else :content="section.content ?? []" />
+      <p v-if="section.footnote" class="footnote">{{ section.footnote }}</p>
     </div>
   </div>
 </div>
@@ -108,4 +109,9 @@ const activeKey = ref(sections[0]!.key)
   @media (prefers-reduced-motion: reduce)
     transition: none
     transform: none
+
+.footnote
+  margin: 0
+  font-size: 0.78rem
+  font-style: italic
 </style>
