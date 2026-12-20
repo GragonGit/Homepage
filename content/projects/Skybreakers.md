@@ -17,13 +17,14 @@ developmentTime: ~100 h
 
 stack:
   - label: Unity
-    icon: devicon:unity
+    icon: devicon-plain:unity
     url: https://unity.com
   - label: C#
     icon: devicon:csharp
     url: https://learn.microsoft.com/dotnet/csharp
   - label: HLSL
-    icon: vscode-icons:file-type-hlsl
+    icon: material-icon-theme:shader
+    url: https://learn.microsoft.com/windows/win32/direct3dhlsl/dx-graphics-hlsl
 
 links:
   # - label: Play in Browser
