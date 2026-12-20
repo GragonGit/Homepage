@@ -21,8 +21,8 @@ const { data: project } = await useAsyncData(`project-${slug}`, () =>
 
 if (!project.value) {
   throw createError({
-    statusCode: 404,
-    statusMessage: 'Project not found',
+    status: 404,
+    statusText: 'Project not found',
     fatal: true
   })
 }
