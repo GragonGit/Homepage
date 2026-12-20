@@ -2,10 +2,10 @@
   <Transition name="fade">
   <template v-if="isVisible">
       <nav class="nav-container">
-        <button v-for="nav in navbarNavigation" :key="nav.label" class="app-top">
-          <AppCard v-bind="nav" label="" border-width="--border-s" />
-          <!-- <AppCard v-bind="nav" label="" border-width="--border-s" :active="getSectionId(nav.url) === activeSection"/> -->
-        </button>
+        <AppCard v-for="nav in navbarNavigation" :key="nav.label" v-bind="nav" icon-only border-width="--border-s"
+          class="nav-item" />
+        <!-- <AppCard v-for="nav in navbarNavigation" :key="nav.label" v-bind="nav" icon-only border-width="--border-s"
+          class="nav-item" :active="getSectionId(nav.url) === activeSection" /> -->
       </nav>
     </template>
   </Transition>
@@ -72,13 +72,8 @@ onUnmounted(() => {
 
   z-index: 50
 
-.app-top
+.nav-item
   width: 3rem
-
-  border: none
-  background: none
-  padding: 0
-  cursor: pointer
 
 .fade-enter-active,
 .fade-leave-active

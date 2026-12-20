@@ -1,8 +1,8 @@
 <template>
 <div class="card" :class="{ 'is-active': active }" :style="borderWidthStyle">
   <Icon :name="icon ?? 'material-symbols:cookie'" />
-  <NuxtLink :to="url" :target />
-  <span v-if="label !== ''" class="label">{{ label }}</span>
+  <NuxtLink :to="url" :target :aria-label="label" />
+  <span v-if="!iconOnly" class="label">{{ label }}</span>
 </div>
 </template>
 
@@ -11,6 +11,7 @@ const props = defineProps<{
   label: string
   url: string
   icon?: string
+  iconOnly?: boolean
 
   borderWidth?: string
   active?: boolean
