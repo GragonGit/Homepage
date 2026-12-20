@@ -1,22 +1,15 @@
 # Changelog
-Welcome to the Changelog. The versioning works as follows:
-- `X` is for new major features
-- `Y` is for changes to existing features
-- `Z` is for bug fixes and minor changes
+Welcome to the Changelog. Versions follow the format `X.Y.Z`:
+- `X` for a redesign of the page
+- `Y` for new content or features
+- `Z` for bug fixes and minor changes
 
-Changes in the repository not influencing the actual application e.g. Issue Templates do not require a version change.
+## 1.0.0 - Homepage Release
+- Released the Homepage
+- Projects, About, Skills and Contact Sections
+- Detailed Project Pages
 
-## 1.0.0 - Release the Homepage
-- Released Homepage
-- Used Modules
-  - Added @nuxt/eslint – https://nuxt.com/modules/eslint
-  - Added @nuxt/icon – https://nuxt.com/modules/icon
-  - Added @nuxt/image – https://nuxt.com/modules/image
-  - Added @nuxt/content – https://nuxt.com/modules/content
-
-It's the glorious project setup.
-
-**This page is all about me. So, let's go me! I guess.**
+This page is all about me. So, let's go me!
 
 ---
 
