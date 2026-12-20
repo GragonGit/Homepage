@@ -1,4 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+const baseURL = process.env.NUXT_APP_BASE_URL ?? '/'
+
 export default defineNuxtConfig({
   compatibilityDate: '2026-08-25',
   devtools: { enabled: true },
@@ -12,7 +14,7 @@ export default defineNuxtConfig({
         lang: 'en',
       },
       link: [
-        { rel: 'icon', type: 'image/svg+xml', href: 'favicon.ico' },
+        { rel: 'icon', type: 'image/x-icon', href: `${baseURL}favicon.ico` },
       ]
     }
   },
