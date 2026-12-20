@@ -3,9 +3,7 @@
   <template v-if="isVisible">
       <nav class="nav-container">
         <AppCard v-for="nav in navbarNavigation" :key="nav.label" v-bind="nav" icon-only border-width="--border-s"
-          class="nav-item" />
-        <!-- <AppCard v-for="nav in navbarNavigation" :key="nav.label" v-bind="nav" icon-only border-width="--border-s"
-          class="nav-item" :active="getSectionId(nav.url) === activeSection" /> -->
+          class="nav-item" :active="getSectionId(nav.url) === highlightedSection" />
       </nav>
     </template>
   </Transition>
@@ -14,13 +12,20 @@
 <script setup lang="ts">
 const SCROLL_THRESHOLD = 300
 
+const nuxtApp = useNuxtApp()
+
 const isVisible = ref(false)
+const isAtBottom = ref(false)
 const activeSection = ref<string | null>(null)
+const lastSection = ref<string | null>(null)
+
+const highlightedSection = computed(() => isAtBottom.value && lastSection.value ? lastSection.value : activeSection.value)
 
 let observer: IntersectionObserver | null = null
 
 function handleScroll() {
   isVisible.value = window.scrollY > SCROLL_THRESHOLD
+  isAtBottom.value = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 1
 }
 
 function getSectionId(url: string) {
@@ -28,9 +33,14 @@ function getSectionId(url: string) {
 }
 
 function setupObserver() {
+  observer?.disconnect()
+  activeSection.value = null
+
   const sections = navbarNavigation
     .map(nav => document.getElementById(getSectionId(nav.url)))
     .filter((el): el is HTMLElement => el !== null)
+
+  lastSection.value = sections.at(-1)?.id ?? null
 
   observer = new IntersectionObserver(
     (entries) => {
@@ -48,6 +58,8 @@ function setupObserver() {
   sections.forEach(section => observer!.observe(section))
 }
 
+const removePageFinishHook = nuxtApp.hook('page:finish', setupObserver)
+
 onMounted(() => {
   window.addEventListener('scroll', handleScroll, { passive: true })
   handleScroll()
@@ -56,6 +68,7 @@ onMounted(() => {
 
 onUnmounted(() => {
   window.removeEventListener('scroll', handleScroll)
+  removePageFinishHook()
   observer?.disconnect()
 })
 </script>
