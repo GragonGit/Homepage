@@ -29,6 +29,8 @@ const target = computed(() => props.sameTab ? undefined : '_blank')
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 .skill-card
   position: relative
 
@@ -46,7 +48,7 @@ const target = computed(() => props.sameTab ? undefined : '_blank')
   
   cursor: pointer
 
-  &:hover, &:focus-visible
+  @include hover-or-focus
     transform: translate(-4px, -4px)
     box-shadow: 4px 4px 0px 0px var(--accent)
     text-shadow: none

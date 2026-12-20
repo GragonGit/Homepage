@@ -32,6 +32,8 @@ defineProps<{
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 .project-display
   height: 100%
 
@@ -74,7 +76,7 @@ defineProps<{
     height: 1.5rem
 
 a.tech
-  &:hover, &:focus-visible
+  @include hover-or-focus
     transform: translate(-4px, -4px)
     box-shadow: 4px 4px 0 0 var(--secondary)
     color: var(--secondary)

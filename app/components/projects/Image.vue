@@ -17,13 +17,15 @@ const resolvedSrc = computed(() => useAsset(props.src))
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 .image-container
   position: relative
   aspect-ratio: 16 / 9
   overflow: hidden
   border: solid var(--border-s) var(--secondary)
 
-  &:hover, &:focus-visible, &:focus-within
+  @include hover-or-focus((':focus-within',))
     // .filtered-img
     //   opacity: 0
     //   transform: scale(1.03)

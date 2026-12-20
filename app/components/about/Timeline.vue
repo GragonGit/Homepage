@@ -35,6 +35,8 @@ defineProps<{
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 .timeline
   display: flex
   flex-direction: column
@@ -115,7 +117,7 @@ defineProps<{
   text-underline-offset: 2px
   color: var(--secondary)
 
-  &:hover
+  @include hover-or-focus
     color: var(--accent)
 
   &--soon

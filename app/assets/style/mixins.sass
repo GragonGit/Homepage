@@ -1,0 +1,11 @@
+@mixin hover-or-focus($extra-states: ())
+  &:focus-visible
+    @content
+
+  @each $state in $extra-states
+    &#{$state}
+      @content
+
+  @media (hover: hover)
+    &:hover
+      @content

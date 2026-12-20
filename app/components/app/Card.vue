@@ -32,6 +32,8 @@ const borderWidthStyle = computed(() => ({
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 .card
   box-sizing: border-box
 
@@ -53,7 +55,7 @@ const borderWidthStyle = computed(() => ({
 
   cursor: pointer
 
-  &:hover, &:focus-visible, &:has(:focus-visible), &.is-active
+  @include hover-or-focus((':has(:focus-visible)', '.is-active'))
     transform: translate(-4px, -4px)
     box-shadow: 4px 4px 0px 0px var(--secondary)
 

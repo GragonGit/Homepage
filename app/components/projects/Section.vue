@@ -31,6 +31,8 @@ const { data: featuredProjects } = await useAsyncData('featured-projects', () =>
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 section
   --primary: var(--theme-black)
   --secondary: var(--theme-white)
@@ -72,7 +74,7 @@ a
 
     background-image: repeating-linear-gradient(45deg, var(--secondary), var(--secondary) 20px, transparent 20px, transparent 40px)
 
-  &:hover, &:focus-visible
+  @include hover-or-focus
     &::before
       background-image: repeating-linear-gradient(45deg, var(--accent), var(--accent) 20px, transparent 20px, transparent 40px)
 

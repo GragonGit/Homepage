@@ -49,6 +49,8 @@ const meta = computed(() => [
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 .hero
   --primary: var(--theme-black)
   --secondary: var(--theme-white)
@@ -70,7 +72,7 @@ const meta = computed(() => [
   text-transform: uppercase
   color: var(--accent)
 
-  &:hover, &:focus-visible
+  @include hover-or-focus
     color: var(--accent)
 
 .back-link
@@ -150,7 +152,7 @@ const meta = computed(() => [
     width: 1.2em
     height: 1.2em
 
-  &:hover, &:focus-visible
+  @include hover-or-focus
     transform: translate(-4px, -4px)
     box-shadow: 4px 4px 0 0 var(--secondary)
     color: var(--secondary)
@@ -160,7 +162,7 @@ const meta = computed(() => [
   border-color: var(--accent)
   color: var(--theme-white)
 
-  &:hover, &:focus-visible
+  @include hover-or-focus
     color: var(--theme-white)
     box-shadow: 4px 4px 0 0 var(--accent)
 

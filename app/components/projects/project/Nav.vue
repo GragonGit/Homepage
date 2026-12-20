@@ -50,6 +50,8 @@ const nextProject = computed(() => surround.value?.[1] ?? null)
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 .surround-grid
   display: grid
   grid-template-columns: 1fr 1fr
@@ -81,7 +83,7 @@ const nextProject = computed(() => surround.value?.[1] ?? null)
     text-transform: uppercase
     opacity: 0.7
 
-  &:hover, &:focus-visible
+  @include hover-or-focus
     color: var(--accent)
 
 .surround-next

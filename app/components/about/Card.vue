@@ -28,6 +28,8 @@ const activeKey = ref(sections[0]!.key)
 </script>
 
 <style lang="sass" scoped>
+@use '~/assets/style/mixins' as *
+
 .about-card
   display: flex
   flex-direction: column
@@ -55,7 +57,7 @@ const activeKey = ref(sections[0]!.key)
   cursor: pointer
   font: inherit
 
-  &:hover, &:focus-visible
+  @include hover-or-focus
     box-shadow: 4px 4px 0px 0px var(--secondary)
     transform: translate(-4px, -4px)
 
